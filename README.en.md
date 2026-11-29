@@ -29,7 +29,7 @@ This repository contains the challenge brief. Create your solution in your own r
 - Apply object-oriented programming, SOLID principles, and Clean Code.
 - Implement unit tests with xUnit.
 - Use PostgreSQL.
-- Use the latest available version of Entity Framework Core.
+- Use the latest stable Entity Framework Core release compatible with the solution’s .NET target.
 - Protect API endpoints with Basic authentication.
 - Document the API with Swagger.
 - Write logs to a text file at `./logs/application.log` and exclude the log files from version control through `.gitignore`.

@@ -19,7 +19,7 @@ Este repositório contém o enunciado. Crie sua solução em um repositório pr�
 ## Importante
 
 1. Você deve criar o CRUD para todas as entidades referenciadas neste projeto.
-2. Você deve respeitar as regras obrigatórias, criar novas regras, endpoints e outros necessários paraa entrega do CRUD deste projeto.
+2. Você deve respeitar as regras obrigatórias, criar novas regras, endpoints e outros necessários para a entrega do CRUD deste projeto.
 3. Você pode e deve utilizar padrões de mercado e propor melhores soluções para resolver o problema apresentado, seja criativo.
 4. Testes unitários são importantes e obrigatórios. Buscamos uma cobertura de testes mínima de 70% para este projeto.
 
@@ -29,7 +29,7 @@ Este repositório contém o enunciado. Crie sua solução em um repositório pr�
 - Adoção de Orientação a Objetos, princípios SOLID e Clean Code.
 - Implementação de testes unitários utilizando o framework xUnit.
 - Uso de banco de dados PostgreSQL.
-- Emprego do Entity Framework Core em sua última versão disponível.
+- Use a versão estável mais recente do Entity Framework Core compatível com o .NET de destino da solução.
 - Proteção dos endpoints das APIs com autenticação Basic.
 - Documentação da API com Swagger.
 - Configuração de logs em arquivo texto (`./logs/application.log`), com os arquivos de log devidamente ignorados pelo sistema de controle de versão `.gitignore`.
@@ -61,7 +61,7 @@ A estrutura do projeto deve seguir o padrão Domain-Driven Design (DDD), organiz
 > 
 > [2] Você deve criar os demais endpoints e as demais regras que julgar necessárias
 > 
-> [3] AS REGRAS BAIXO SÃO OBRIGATÓRIAS E NÃO EXCLUEM REGRAS E ENDPOINTS QUE VOCÊ DEVE IMPLEMENTAR PARA UM PROJETO MAIS RESILIENTE E COMPLETO
+> [3] AS REGRAS ABAIXO SÃO OBRIGATÓRIAS E NÃO EXCLUEM REGRAS E ENDPOINTS QUE VOCÊ DEVE IMPLEMENTAR PARA UM PROJETO MAIS RESILIENTE E COMPLETO
 
 - **POST /signup**: Cadastra clientes e usuários, armazenando a senha como hash SHA256.
   - Deve informar os dados que serão armazenados na tabela Customer e uma senha
@@ -110,7 +110,8 @@ O foco da avaliação será na estratégia adotada para o gerenciamento de pedid
 - Rode os testes xUnit a partir da sua solução com `dotnet test` e confira no relatório de cobertura da ferramenta escolhida se a entrega alcança os 70% pedidos.
 
 ## Entrega
-Ao concluir o desafio, disponibilize o código em um repositório Git publico pessoal em seu nome e envie o link para a equipe de recrutamento da PATHBIT. Documente os passos para execução do projeto e quaisquer outras informações que considere relevantes.
+
+Ao concluir o desafio, disponibilize o código em um repositório Git público pessoal em seu nome e envie o link para a equipe de recrutamento da PATHBIT. Documente os passos para execução do projeto e quaisquer outras informações que considere relevantes.
 
 Boa sorte!
 

@@ -29,7 +29,7 @@ Este repositorio contiene el enunciado. Crea la solución en tu propio repositor
 - Aplica la programación orientada a objetos, los principios SOLID y Clean Code.
 - Implementa pruebas unitarias con xUnit.
 - Usa PostgreSQL.
-- Usa la última versión disponible de Entity Framework Core.
+- Usa la versión estable más reciente de Entity Framework Core compatible con el .NET de destino de la solución.
 - Protege los endpoints de la API con autenticación Basic.
 - Documenta la API con Swagger.
 - Registra los logs en el archivo de texto `./logs/application.log` y excluye los archivos de log del control de versiones mediante `.gitignore`.
