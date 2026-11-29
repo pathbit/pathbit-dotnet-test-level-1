@@ -118,6 +118,19 @@ Good luck!
 
 ---
 
+## Coding agent setup
+
+Use Node.js 24 or later with npm to recreate the agent setup after cloning the repository. [Download Node.js](https://nodejs.org/en/download).
+
+```console
+node .pbai4devs/scripts/sincronizar-agentes/SCRIPT.mjs
+node .pbai4devs/scripts/sincronizar-agentes/SCRIPT.mjs --check
+```
+
+The selection is stored in `.pbai4devs/project.json`. The second command checks whether the local agent files are up to date.
+
+---
+
 ## Contributing and Branch Protection
 
 To suggest changes to the challenge brief, open an [issue](https://github.com/pathbit/pathbit-dotnet-test-level-1/issues) or submit a pull request from your fork to `master` and wait for review. To submit your solution, follow the [Submission](#submission) instructions.

@@ -1,0 +1,14 @@
+# Arquivos de agentes gerados localmente
+/.agents/
+/.codex/
+/AGENTS.md
+
+# Recursos locais do Copilot
+/.github/skills/
+/.github/agents/
+/.github/instructions/
+/.github/prompts/
+/.github/rules/
+/.github/copilot/
+/.github/hooks/
+/.github/copilot-instructions.md

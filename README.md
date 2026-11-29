@@ -116,6 +116,19 @@ Boa sorte!
 
 ---
 
+## Configuração dos agentes de código
+
+Para recriar a configuração de agentes depois de clonar o repositório, use Node.js 24 ou superior com npm. [Baixar Node.js](https://nodejs.org/en/download).
+
+```console
+node .pbai4devs/scripts/sincronizar-agentes/SCRIPT.mjs
+node .pbai4devs/scripts/sincronizar-agentes/SCRIPT.mjs --check
+```
+
+A seleção fica em `.pbai4devs/project.json`. O segundo comando verifica se os arquivos locais dos agentes estão atualizados.
+
+---
+
 ## Contributing and Branch Protection
 
 Para sugerir correções no enunciado, abra uma [issue](https://github.com/pathbit/pathbit-dotnet-test-level-1/issues) ou envie um pull request do seu fork para `master` e aguarde a revisão. Para entregar a solução, siga as instruções da seção [Entrega](#entrega).
